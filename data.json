@@ -104,6 +104,10 @@
 			"26-11-02": {
 				"bulk_price": "3.60",
 				"unit_price": "3.60"
+			},
+			"26-12-01": {
+				"bulk_price": "3.50",
+				"unit_price": "3.50"
 			}
 		}
 	},
@@ -212,6 +216,10 @@
 			"26-11-09": {
 				"bulk_price": "3.75",
 				"unit_price": "11.25"
+			},
+			"26-12-01": {
+				"bulk_price": "3.67",
+				"unit_price": "11.00"
 			}
 		}
 	},
@@ -316,6 +324,10 @@
 			"26-11-09": {
 				"bulk_price": "4.10",
 				"unit_price": "4.10"
+			},
+			"26-12-01": {
+				"bulk_price": "4.00",
+				"unit_price": "4.00"
 			}
 		}
 	},
@@ -454,6 +466,10 @@
 			"26-11-02": {
 				"bulk_price": "3.35",
 				"unit_price": "16.75"
+			},
+			"26-12-01": {
+				"bulk_price": "3.25",
+				"unit_price": "16.25"
 			}
 		}
 	},
@@ -558,6 +574,10 @@
 			"26-11-02": {
 				"bulk_price": "3.80",
 				"unit_price": "3.80"
+			},
+			"26-12-01": {
+				"bulk_price": "3.70",
+				"unit_price": "3.70"
 			}
 		}
 	},
@@ -658,6 +678,10 @@
 			"26-11-09": {
 				"bulk_price": "3.58",
 				"unit_price": "10.75"
+			},
+			"26-12-01": {
+				"bulk_price": "3.48",
+				"unit_price": "10.45"
 			}
 		}
 	},
@@ -758,6 +782,10 @@
 			"26-11-09": {
 				"bulk_price": "3.90",
 				"unit_price": "3.90"
+			},
+			"26-12-01": {
+				"bulk_price": "3.80",
+				"unit_price": "3.80"
 			}
 		}
 	},
@@ -2088,6 +2116,10 @@
 			"26-10-05": {
 				"bulk_price": "6.56",
 				"unit_price": "2.95"
+			},
+			"26-12-01": {
+				"bulk_price": "5.89",
+				"unit_price": "2.65"
 			}
 		}
 	},
@@ -2189,6 +2221,10 @@
 			"26-10-19": {
 				"bulk_price": "5.88",
 				"unit_price": "2.50"
+			},
+			"26-12-01": {
+				"bulk_price": "5.06",
+				"unit_price": "2.15"
 			}
 		}
 	},
@@ -13034,6 +13070,10 @@
 			"26-09-28": {
 				"bulk_price": "7.50",
 				"unit_price": "3.75"
+			},
+			"26-12-01": {
+				"bulk_price": "8.00",
+				"unit_price": "4.00"
 			}
 		}
 	},
@@ -15389,6 +15429,9 @@
 				"iva": 4,
 				"bulk_price": "2.50",
 				"unit_price": "2.50"
+			},
+			"26-12-01": {
+				"iva": null
 			}
 		}
 	},
@@ -22814,6 +22857,10 @@
 			"26-11-23": {
 				"bulk_price": "2.06",
 				"unit_price": "0.68"
+			},
+			"26-12-01": {
+				"bulk_price": "2.79",
+				"unit_price": "0.92"
 			}
 		}
 	},
@@ -23153,6 +23200,10 @@
 				"iva": null,
 				"bulk_price": "2.70",
 				"unit_price": "0.89"
+			},
+			"26-12-01": {
+				"bulk_price": "2.76",
+				"unit_price": "0.91"
 			}
 		}
 	},
@@ -23442,6 +23493,10 @@
 			"26-10-12": {
 				"bulk_price": "1.76",
 				"unit_price": "6.96"
+			},
+			"26-12-01": {
+				"bulk_price": "1.82",
+				"unit_price": "7.20"
 			}
 		}
 	},
@@ -23716,6 +23771,10 @@
 			"26-11-16": {
 				"bulk_price": "3.15",
 				"unit_price": "6.24"
+			},
+			"26-12-01": {
+				"bulk_price": "2.58",
+				"unit_price": "5.10"
 			}
 		}
 	},
@@ -23861,6 +23920,10 @@
 			"26-11-23": {
 				"bulk_price": "3.15",
 				"unit_price": "1.04"
+			},
+			"26-12-01": {
+				"bulk_price": "2.70",
+				"unit_price": "0.89"
 			}
 		}
 	},
@@ -26171,6 +26234,10 @@
 			"26-11-16": {
 				"bulk_price": "11.00",
 				"unit_price": "11.00"
+			},
+			"26-12-01": {
+				"bulk_price": "11.90",
+				"unit_price": "11.90"
 			}
 		}
 	},
@@ -26392,6 +26459,10 @@
 			"26-11-16": {
 				"bulk_price": "11.00",
 				"unit_price": "11.00"
+			},
+			"26-12-01": {
+				"bulk_price": "11.90",
+				"unit_price": "11.90"
 			}
 		}
 	},
@@ -27598,6 +27669,10 @@
 			"26-06-22": {
 				"bulk_price": "3.33",
 				"unit_price": "2.50"
+			},
+			"26-12-01": {
+				"bulk_price": "2.67",
+				"unit_price": "2.00"
 			}
 		}
 	},
@@ -28638,6 +28713,10 @@
 			"26-02-23": {
 				"bulk_price": "3.73",
 				"unit_price": "2.80"
+			},
+			"26-12-01": {
+				"bulk_price": "3.60",
+				"unit_price": "2.70"
 			}
 		}
 	},
@@ -34939,6 +35018,10 @@
 			},
 			"26-08-17": {
 				"iva": null
+			},
+			"26-12-01": {
+				"unit_size": 0.35,
+				"unit_price": "2.73"
 			}
 		}
 	},
@@ -35090,6 +35173,10 @@
 			"25-12-29": {
 				"bulk_price": "15.50",
 				"unit_price": "18.60"
+			},
+			"26-12-01": {
+				"bulk_price": "16.90",
+				"unit_price": "20.28"
 			}
 		}
 	},
@@ -35135,6 +35222,10 @@
 				"iva": null,
 				"bulk_price": "13.50",
 				"unit_price": "45.90"
+			},
+			"26-12-01": {
+				"bulk_price": "11.50",
+				"unit_price": "39.10"
 			}
 		}
 	},
@@ -36776,6 +36867,10 @@
 			"26-10-19": {
 				"bulk_price": "5.80",
 				"unit_price": "3.10"
+			},
+			"26-12-01": {
+				"bulk_price": "5.60",
+				"unit_price": "3.00"
 			}
 		}
 	},
@@ -36846,6 +36941,10 @@
 			"26-04-27": {
 				"bulk_price": "7.25",
 				"unit_price": "3.99"
+			},
+			"26-12-01": {
+				"bulk_price": "7.15",
+				"unit_price": "3.93"
 			}
 		}
 	},
@@ -37219,6 +37318,10 @@
 			"26-10-05": {
 				"bulk_price": "7.78",
 				"unit_price": "4.20"
+			},
+			"26-12-01": {
+				"bulk_price": "7.41",
+				"unit_price": "4.00"
 			}
 		}
 	},
@@ -40236,6 +40339,10 @@
 			"26-10-19": {
 				"bulk_price": "8.60",
 				"unit_price": "1.60"
+			},
+			"26-12-01": {
+				"bulk_price": "9.14",
+				"unit_price": "1.70"
 			}
 		}
 	},
@@ -43622,6 +43729,9 @@
 				"bulk_price": "23.00",
 				"unit_price": "2.30",
 				"size_format": "kg"
+			},
+			"26-12-01": {
+				"iva": null
 			}
 		}
 	},
@@ -60990,6 +61100,10 @@
 			"26-11-23": {
 				"bulk_price": "53.00",
 				"unit_price": "2.65"
+			},
+			"26-12-01": {
+				"bulk_price": "43.00",
+				"unit_price": "2.15"
 			}
 		}
 	},
@@ -68814,6 +68928,10 @@
 			"26-11-23": {
 				"unit_size": 0.17,
 				"unit_price": "0.54"
+			},
+			"26-12-01": {
+				"unit_size": 0.16,
+				"unit_price": "0.51"
 			}
 		}
 	},
@@ -72593,6 +72711,10 @@
 			"26-09-07": {
 				"bulk_price": "1.05",
 				"unit_price": "1.05"
+			},
+			"26-12-01": {
+				"bulk_price": "0.90",
+				"unit_price": "0.90"
 			}
 		}
 	},
@@ -73844,6 +73966,10 @@
 			"26-11-16": {
 				"unit_size": 0.25,
 				"unit_price": "0.48"
+			},
+			"26-12-01": {
+				"unit_size": 0.24,
+				"unit_price": "0.46"
 			}
 		}
 	},
@@ -74656,6 +74782,10 @@
 			"26-11-16": {
 				"unit_size": 0.39,
 				"unit_price": "0.99"
+			},
+			"26-12-01": {
+				"unit_size": 0.41,
+				"unit_price": "1.05"
 			}
 		}
 	},
@@ -75382,6 +75512,10 @@
 			"26-11-23": {
 				"unit_size": 0.75,
 				"unit_price": "2.48"
+			},
+			"26-12-01": {
+				"unit_size": 0.6,
+				"unit_price": "1.98"
 			}
 		}
 	},
@@ -84345,6 +84479,10 @@
 			"26-09-28": {
 				"bulk_price": "29.50",
 				"unit_price": "2.95"
+			},
+			"26-12-01": {
+				"bulk_price": "24.50",
+				"unit_price": "2.45"
 			}
 		}
 	},
@@ -86262,6 +86400,9 @@
 			"26-04-20": {
 				"iva": null,
 				"unit_price": "1.70"
+			},
+			"26-12-01": {
+				"unit_price": "1.80"
 			}
 		}
 	},
@@ -105699,6 +105840,10 @@
 			"26-04-06": {
 				"bulk_price": "7.86",
 				"unit_price": "2.75"
+			},
+			"26-12-01": {
+				"bulk_price": "7.71",
+				"unit_price": "2.70"
 			}
 		}
 	},
@@ -105745,6 +105890,10 @@
 			"26-04-06": {
 				"bulk_price": "7.86",
 				"unit_price": "2.75"
+			},
+			"26-12-01": {
+				"bulk_price": "7.71",
+				"unit_price": "2.70"
 			}
 		}
 	},
@@ -105830,6 +105979,11 @@
 				"bulk_price": "7.86",
 				"unit_price": "2.20",
 				"size_format": "kg"
+			},
+			"26-12-01": {
+				"iva": null,
+				"bulk_price": "7.14",
+				"unit_price": "2.00"
 			}
 		}
 	},
@@ -111423,6 +111577,10 @@
 			"26-09-07": {
 				"bulk_price": "11.00",
 				"unit_price": "2.75"
+			},
+			"26-12-01": {
+				"bulk_price": "7.80",
+				"unit_price": "1.95"
 			}
 		}
 	},
@@ -111484,6 +111642,10 @@
 			"26-09-07": {
 				"bulk_price": "7.90",
 				"unit_price": "3.95"
+			},
+			"26-12-01": {
+				"bulk_price": "5.90",
+				"unit_price": "2.95"
 			}
 		}
 	},
@@ -111549,6 +111711,10 @@
 			"26-09-07": {
 				"bulk_price": "5.95",
 				"unit_price": "5.95"
+			},
+			"26-12-01": {
+				"bulk_price": "4.95",
+				"unit_price": "4.95"
 			}
 		}
 	},
@@ -112283,6 +112449,10 @@
 			"26-02-16": {
 				"bulk_price": "3.07",
 				"unit_price": "2.30"
+			},
+			"26-12-01": {
+				"bulk_price": "2.87",
+				"unit_price": "2.15"
 			}
 		}
 	},
@@ -113953,6 +114123,10 @@
 				"iva": null,
 				"bulk_price": "3.60",
 				"unit_price": "2.70"
+			},
+			"26-12-01": {
+				"bulk_price": "3.73",
+				"unit_price": "2.80"
 			}
 		}
 	},
@@ -113976,6 +114150,10 @@
 			"25-12-01": {
 				"bulk_price": "4.67",
 				"unit_price": "3.50"
+			},
+			"26-12-01": {
+				"bulk_price": "4.80",
+				"unit_price": "3.60"
 			}
 		}
 	},
@@ -114017,6 +114195,10 @@
 			"25-12-29": {
 				"bulk_price": "2.87",
 				"unit_price": "2.15"
+			},
+			"26-12-01": {
+				"bulk_price": "3.33",
+				"unit_price": "2.50"
 			}
 		}
 	},
@@ -114466,6 +114648,10 @@
 			"26-01-05": {
 				"bulk_price": "10.94",
 				"unit_price": "8.75"
+			},
+			"26-12-01": {
+				"bulk_price": "11.63",
+				"unit_price": "9.30"
 			}
 		}
 	},
@@ -114528,6 +114714,10 @@
 			"26-01-05": {
 				"bulk_price": "10.94",
 				"unit_price": "8.75"
+			},
+			"26-12-01": {
+				"bulk_price": "11.63",
+				"unit_price": "9.30"
 			}
 		}
 	},
@@ -114561,6 +114751,10 @@
 			"26-01-05": {
 				"bulk_price": "14.38",
 				"unit_price": "5.75"
+			},
+			"26-12-01": {
+				"bulk_price": "15.75",
+				"unit_price": "6.30"
 			}
 		}
 	},
@@ -115666,6 +115860,10 @@
 			"26-04-20": {
 				"bulk_price": "27.00",
 				"unit_price": "17.55"
+			},
+			"26-12-01": {
+				"bulk_price": "29.00",
+				"unit_price": "18.85"
 			}
 		}
 	},
@@ -115843,6 +116041,10 @@
 			},
 			"25-12-01": {
 				"iva": null
+			},
+			"26-12-01": {
+				"bulk_price": "14.75",
+				"unit_price": "2.95"
 			}
 		}
 	},
@@ -115962,6 +116164,10 @@
 				"iva": null,
 				"bulk_price": "12.00",
 				"unit_price": "1.80"
+			},
+			"26-12-01": {
+				"bulk_price": "11.67",
+				"unit_price": "1.75"
 			}
 		}
 	},
@@ -117343,6 +117549,10 @@
 			"26-01-05": {
 				"bulk_price": "6.40",
 				"unit_price": "1.60"
+			},
+			"26-12-01": {
+				"bulk_price": "8.00",
+				"unit_price": "2.00"
 			}
 		}
 	},
@@ -117834,6 +118044,10 @@
 			"25-12-22": {
 				"bulk_price": "12.88",
 				"unit_price": "6.70"
+			},
+			"26-12-01": {
+				"bulk_price": "13.46",
+				"unit_price": "7.00"
 			}
 		}
 	},
@@ -119545,6 +119759,10 @@
 				"iva": null,
 				"bulk_price": "23.75",
 				"unit_price": "4.75"
+			},
+			"26-12-01": {
+				"bulk_price": "22.50",
+				"unit_price": "4.50"
 			}
 		}
 	},
@@ -127686,6 +127904,10 @@
 			},
 			"26-06-01": {
 				"iva": null
+			},
+			"26-12-01": {
+				"bulk_price": "9.17",
+				"unit_price": "5.50"
 			}
 		}
 	},
@@ -129596,6 +129818,10 @@
 			"26-11-23": {
 				"bulk_price": "1.94",
 				"unit_price": "5.12"
+			},
+			"26-12-01": {
+				"bulk_price": "2.79",
+				"unit_price": "7.36"
 			}
 		}
 	},
@@ -132423,6 +132649,10 @@
 			"26-09-28": {
 				"bulk_price": "11.60",
 				"unit_price": "2.90"
+			},
+			"26-12-01": {
+				"bulk_price": "11.00",
+				"unit_price": "2.75"
 			}
 		}
 	},
@@ -133589,6 +133819,10 @@
 				"iva": null,
 				"bulk_price": "19.33",
 				"unit_price": "2.90"
+			},
+			"26-12-01": {
+				"bulk_price": "18.33",
+				"unit_price": "2.75"
 			}
 		}
 	},
@@ -134168,6 +134402,10 @@
 			"25-12-22": {
 				"bulk_price": "15.50",
 				"unit_price": "1.55"
+			},
+			"26-12-01": {
+				"bulk_price": "17.50",
+				"unit_price": "1.75"
 			}
 		}
 	},
@@ -134481,6 +134719,10 @@
 				"iva": null,
 				"bulk_price": "9.50",
 				"unit_price": "16.63"
+			},
+			"26-12-01": {
+				"bulk_price": "8.90",
+				"unit_price": "15.58"
 			}
 		}
 	},
@@ -135172,6 +135414,10 @@
 			"26-11-02": {
 				"bulk_price": "3.35",
 				"unit_price": "16.75"
+			},
+			"26-12-01": {
+				"bulk_price": "3.25",
+				"unit_price": "16.25"
 			}
 		}
 	},
@@ -135546,6 +135792,10 @@
 			"26-04-06": {
 				"bulk_price": "7.86",
 				"unit_price": "2.75"
+			},
+			"26-12-01": {
+				"bulk_price": "7.71",
+				"unit_price": "2.70"
 			}
 		}
 	},
@@ -135715,6 +135965,10 @@
 			"26-11-02": {
 				"bulk_price": "2.55",
 				"unit_price": "8.40"
+			},
+			"26-12-01": {
+				"bulk_price": "2.70",
+				"unit_price": "8.90"
 			}
 		}
 	},
@@ -135784,6 +136038,10 @@
 			"26-10-19": {
 				"bulk_price": "21.00",
 				"unit_price": "17.85"
+			},
+			"26-12-01": {
+				"bulk_price": "20.00",
+				"unit_price": "17.00"
 			}
 		}
 	},
@@ -137179,6 +137437,10 @@
 			"26-11-09": {
 				"bulk_price": "38.00",
 				"unit_price": "2.85"
+			},
+			"26-12-01": {
+				"bulk_price": "33.33",
+				"unit_price": "2.50"
 			}
 		}
 	},
@@ -138129,6 +138391,10 @@
 			"26-08-03": {
 				"bulk_price": "9.00",
 				"unit_price": "9.00"
+			},
+			"26-12-01": {
+				"bulk_price": "8.90",
+				"unit_price": "8.90"
 			}
 		}
 	},
@@ -138323,6 +138589,10 @@
 			"26-11-16": {
 				"bulk_price": "2.67",
 				"unit_price": "8.80"
+			},
+			"26-12-01": {
+				"bulk_price": "2.30",
+				"unit_price": "7.60"
 			}
 		}
 	},
@@ -138352,6 +138622,10 @@
 			"26-11-16": {
 				"bulk_price": "2.73",
 				"unit_price": "0.90"
+			},
+			"26-12-01": {
+				"bulk_price": "2.39",
+				"unit_price": "0.79"
 			}
 		}
 	},
@@ -140948,6 +141222,10 @@
 				"bulk_price": "3.03",
 				"unit_price": "6.00",
 				"size_format": "l"
+			},
+			"26-12-01": {
+				"bulk_price": "3.09",
+				"unit_price": "6.12"
 			}
 		}
 	},
@@ -140960,6 +141238,10 @@
 				"bulk_price": "3.03",
 				"unit_price": "1.00",
 				"size_format": "l"
+			},
+			"26-12-01": {
+				"bulk_price": "3.09",
+				"unit_price": "1.02"
 			}
 		}
 	},
@@ -142268,6 +142550,10 @@
 				"bulk_price": "37.50",
 				"unit_price": "7.50",
 				"size_format": "l"
+			},
+			"26-12-01": {
+				"bulk_price": "32.50",
+				"unit_price": "6.50"
 			}
 		}
 	},
@@ -142280,6 +142566,10 @@
 				"bulk_price": "37.50",
 				"unit_price": "7.50",
 				"size_format": "l"
+			},
+			"26-12-01": {
+				"bulk_price": "32.50",
+				"unit_price": "6.50"
 			}
 		}
 	},
@@ -142479,6 +142769,10 @@
 			"26-11-09": {
 				"bulk_price": "6.46",
 				"unit_price": "16.15"
+			},
+			"26-12-01": {
+				"bulk_price": "5.18",
+				"unit_price": "12.95"
 			}
 		}
 	},
@@ -143595,6 +143889,10 @@
 			"26-09-28": {
 				"bulk_price": "1.99",
 				"unit_price": "1.99"
+			},
+			"26-12-01": {
+				"bulk_price": "1.60",
+				"unit_price": "1.60"
 			}
 		}
 	},
@@ -143735,6 +144033,10 @@
 				"bulk_price": "19.00",
 				"unit_price": "2.85",
 				"size_format": "kg"
+			},
+			"26-12-01": {
+				"bulk_price": "18.33",
+				"unit_price": "2.75"
 			}
 		}
 	},
@@ -144239,6 +144541,10 @@
 				"bulk_price": "37.50",
 				"unit_price": "7.50",
 				"size_format": "l"
+			},
+			"26-12-01": {
+				"bulk_price": "32.50",
+				"unit_price": "6.50"
 			}
 		}
 	},
@@ -144515,6 +144821,10 @@
 				"bulk_price": "16.67",
 				"unit_price": "3.00",
 				"size_format": "kg"
+			},
+			"26-12-01": {
+				"bulk_price": "16.11",
+				"unit_price": "2.90"
 			}
 		}
 	},
@@ -145467,6 +145777,10 @@
 			"26-11-16": {
 				"bulk_price": "7.35",
 				"unit_price": "2.50"
+			},
+			"26-12-01": {
+				"bulk_price": "9.85",
+				"unit_price": "3.35"
 			}
 		}
 	},
@@ -145855,6 +146169,10 @@
 				"bulk_price": "9.95",
 				"unit_price": "19.90",
 				"size_format": "kg"
+			},
+			"26-12-01": {
+				"bulk_price": "9.00",
+				"unit_price": "18.00"
 			}
 		}
 	},
@@ -145926,6 +146244,210 @@
 				"unit_size": 0.225,
 				"bulk_price": "10.44",
 				"unit_price": "2.35",
+				"size_format": "kg"
+			}
+		}
+	},
+	"19976": {
+		"name": "Patatas fritas onduladas sabor sal y vinagre",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.15,
+				"bulk_price": "8.33",
+				"unit_price": "1.25",
+				"size_format": "kg"
+			}
+		}
+	},
+	"11847": {
+		"name": "Café molido mezcla Marcilla gran aroma",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.25,
+				"bulk_price": "14.00",
+				"unit_price": "3.50",
+				"size_format": "kg"
+			}
+		}
+	},
+	"17651": {
+		"name": "Hamburguesa de lomo de cerdo duroc",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.24,
+				"bulk_price": "9.17",
+				"unit_price": "2.20",
+				"size_format": "kg"
+			}
+		}
+	},
+	"18831": {
+		"name": "Hamburguesa de pollo",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.24,
+				"bulk_price": "10.42",
+				"unit_price": "2.50",
+				"size_format": "kg"
+			}
+		}
+	},
+	"18830": {
+		"name": "Hamburguesa de cerdo con secreto, boletus, trufa y parmesano",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.24,
+				"bulk_price": "10.42",
+				"unit_price": "2.50",
+				"size_format": "kg"
+			}
+		}
+	},
+	"18371": {
+		"name": "Mini sticks longaniza extra Hacendado",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.2,
+				"bulk_price": "19.00",
+				"unit_price": "3.80",
+				"size_format": "kg"
+			}
+		}
+	},
+	"52160": {
+		"name": "Bloc foie gras de pato Martiko",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.13,
+				"bulk_price": "51.92",
+				"unit_price": "6.75",
+				"size_format": "kg"
+			}
+		}
+	},
+	"52173": {
+		"name": "Pastel de pescado Hacendado",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.2,
+				"bulk_price": "14.75",
+				"unit_price": "2.95",
+				"size_format": "kg"
+			}
+		}
+	},
+	"18998": {
+		"name": "Queso viejo de oveja con ajo negro Hacendado",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.23,
+				"bulk_price": "21.30",
+				"unit_price": "4.90",
+				"size_format": "kg"
+			}
+		}
+	},
+	"18792": {
+		"name": "Cheesecake con turrón muy cremoso Hacendado congelado",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.35,
+				"bulk_price": "16.29",
+				"unit_price": "5.70",
+				"size_format": "kg"
+			}
+		}
+	},
+	"17994": {
+		"name": "Espuma cabello Volum Deliplus fijación 2",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.25,
+				"bulk_price": "6.20",
+				"unit_price": "1.55",
+				"size_format": "l"
+			}
+		}
+	},
+	"17992": {
+		"name": "Espuma cabello Xtra Forte Deliplus fijación 4",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.25,
+				"bulk_price": "6.20",
+				"unit_price": "1.55",
+				"size_format": "l"
+			}
+		}
+	},
+	"17993": {
+		"name": "Espuma cabello Ondas Curly Deliplus fijación 3",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.25,
+				"bulk_price": "6.20",
+				"unit_price": "1.55",
+				"size_format": "l"
+			}
+		}
+	},
+	"18750": {
+		"name": "Mascarilla facial Navideña Cookie Mask Deliplus con extracto de cacao",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 1.0,
+				"bulk_price": "2.00",
+				"unit_price": "2.00",
+				"size_format": "ud"
+			}
+		}
+	},
+	"18795": {
+		"name": "Detergente ropa jabón natural de Marsella Bosque Verde líquido",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 3.0,
+				"bulk_price": "1.17",
+				"unit_price": "3.50",
+				"size_format": "l"
+			}
+		}
+	},
+	"18794": {
+		"name": "Detergente ropa Colonia Hipoalergénico Bosque Verde líquido",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 3.0,
+				"bulk_price": "1.17",
+				"unit_price": "3.50",
+				"size_format": "l"
+			}
+		}
+	},
+	"18261": {
+		"name": "Pan tostado canapé Hacendado",
+		"data": {
+			"26-12-01": {
+				"iva": null,
+				"unit_size": 0.1,
+				"bulk_price": "10.50",
+				"unit_price": "1.05",
 				"size_format": "kg"
 			}
 		}
